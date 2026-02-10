@@ -173,12 +173,13 @@ Number of subnets = 2^(number of borrowed bits)
 
 ### Step 3: Enumerate subnets when borrowing 2 bits
 
-| Subnet # | Subnet Bits | Last Octet Binary | Network Address |
-|-----------|------------|-----------------|----------------|
-| 1         | 00         | 000000          | 192.168.1.0    |
-| 2         | 01         | 01000000        | 192.168.1.64   |
-| 3         | 10         | 10000000        | 192.168.1.128  |
-| 4         | 11         | 11000000        | 192.168.1.192  |
+| Subnet # | Subnet Bits (borrowed) | Host Bits | Full Last Octet Binary | Network Address |
+| -------- | ---------------------- | --------- | ---------------------- | --------------- |
+| 1        | 00                     | 000000    | 00000000               | 192.168.1.0     |
+| 2        | 01                     | 000000    | 01000000               | 192.168.1.64    |
+| 3        | 10                     | 000000    | 10000000               | 192.168.1.128   |
+| 4        | 11                     | 000000    | 11000000               | 192.168.1.192   |
+
 
 ✅ Each extra bit **doubles** the number of subnets.
 
